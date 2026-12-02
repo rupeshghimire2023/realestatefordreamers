@@ -10,7 +10,7 @@ A professional, high-performance real estate web application built for Kritika K
 
 Intent Analysis: Automatically detects if a lead is a Buyer or Seller.
 
-Personalized Response: Uses Gemini AI to write a warm, context-aware email response.
+Personalized Response: Uses a free AI model (Groq) to write a warm, context-aware email response.
 
 Resource Delivery: Automatically attaches (or provides a direct download link to) the appropriate Buyer's Guide or Seller's Roadmap based on the user's specific needs.
 
@@ -25,6 +25,8 @@ Sold: Success stories with "Price Over Asking" metrics and a "Get Home Value" ca
 🧮 Interactive Mortgage Calculator: A real-time calculator allowing users to estimate monthly payments based on interest rates, down payments, and loan terms.
 
 📝 Serverless Lead Generation: The contact and valuation forms save each lead to Firestore and send it through a rate-limited Netlify Function (/api/lead) to Google Apps Script, which writes the Google Sheet and sends the email. A hidden spam-trap field filters out form bots.
+
+📣 Social Media Autopilot: A second Apps Script (apps-script/social) plans three Facebook and Instagram posts a week from the site's tips, listings, blog and reviews, writes captions with AI, makes branded images in Google Slides, and publishes them through Meta's Graph API only after the realtor approves each one. Setup guide: apps-script/social/README.md.
 
 📱 Fully Responsive: Mobile-first design using Tailwind CSS for a premium look on all devices.
 
@@ -108,6 +110,7 @@ Visitors can read listings, testimonials and blog posts, and can only create lea
 
 npx ng test                 # Angular app
 npm run test:functions      # Netlify functions (type-check + tests)
+npm run test:apps-script    # Social posts Apps Script (apps-script/social)
 
 
 👤 Author
